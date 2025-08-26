@@ -1,0 +1,116 @@
+body{
+    border: 1px red solid;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Source Code Pro", monospace;
+}
+
+
+.card{
+    width: 328px;
+    height: 379px;
+    border-radius: 12px;
+    padding: 24px;
+    gap: 16px;
+    color: #FFFFFF;
+    border: 1px solid red;
+}
+
+
+.text{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.rectangle{
+
+    width: 330px;
+    height: 210px;
+    border-radius: 12px;
+    background-color: #DEDEDE;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    
+}
+
+.name{
+    font-weight: 400;
+    font-size: 20px;
+    color: #000000;
+}
+
+.free{
+    font-weight: 600;
+    font-size: 20px;
+    color: #000000;
+}
+
+
+.paragrah{
+    font-weight: 400;
+    font-size: 18px;
+    color: #666666;
+}
+
+.text2{
+    display: flex;
+    align-items: center;
+    justify-content:flex-start;
+    gap: 18px;
+    
+    
+}
+
+.logo{
+    width: 16px;
+    height: 16px;
+    background-color: #DEDEDE;
+    border-radius: 100%;
+}
+
+.text{
+    font-weight: 400;
+    font-size: 14px;
+    color: #666666;
+}
+
+.logo2{
+    width: 16px;
+    height: 16px;
+    background-color: #DEDEDE;
+    border-radius: 100%;
+}
+
+.text2{
+    font-weight: 400;
+    font-size: 14px;
+    color: #666666;
+}
+
+.logo3{
+    width: 16px;
+    height: 16px;
+    background-color: #DEDEDE;
+    border-radius: 100%;
+}
+
+.text3{
+    font-weight: 400;
+    font-size: 14px;
+    color: #666666;
+}
+
+
+
+
+
+
+
